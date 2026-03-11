@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>University Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<section class="header">
+    <nav>
+        <a href="#"><img src="logo.png" alt="University Logo"></a>
+
+        <div class="nav-links" id="navlinks">
+            <i class="fa fa-times" onclick="hidemenu()"></i>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">COURSES</a></li>
+                <li><a href="#">BLOG</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </div>
+
+        <i class="fa fa-bars" onclick="showmenu()"></i>
+    </nav>
+
+    <div class="text-box">
+        <h1>World's Biggest University</h1>
+        <p>
+            Our university provides quality education, experienced faculty,
+            and modern facilities to help students build a successful future.
+        </p>
+        <a href="#" class="hero-btn">Visit Us To Know More</a>
+    </div>
+</section>
+
+<!-- ================= COURSES ================= -->
+<section class="course">
+    <h1>Courses We Offer</h1>
+    <p>
+        We offer a wide range of academic programs designed to develop knowledge,
+        skills, and professional confidence.
+    </p>
+
+    <div class="row">
+        <div class="course-col">
+            <h3>Intermediate</h3>
+            <p>
+                Our intermediate courses help students build a strong foundation
+                for higher studies and competitive exams.
+            </p>
+        </div>
+
+        <div class="course-col">
+            <h3>Degree</h3>
+            <p>
+                Degree programs focus on practical learning, critical thinking,
+                and industry-relevant skills.
+            </p>
+        </div>
+
+        <div class="course-col">
+            <h3>Post Graduation</h3>
+            <p>
+                Post-graduate programs provide advanced knowledge, research
+                opportunities, and career specialization.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CAMPUS ================= -->
+<section class="campus">
+    <h1>Our Global Campus</h1>
+    <p>
+        Our campuses are located in major cities around the world,
+        offering international exposure and cultural diversity.
+    </p>
+
+    <div class="row">
+        <div class="campus-col">
+            <img src="london.png" alt="London Campus">
+            <div class="layer">
+                <h3>LONDON</h3>
+            </div>
+        </div>
+
+        <div class="campus-col">
+            <img src="newyork.png" alt="New York Campus">
+            <div class="layer">
+                <h3>NEW YORK</h3>
+            </div>
+        </div>
+
+        <div class="campus-col">
+            <img src="washington.png" alt="Washington Campus">
+            <div class="layer">
+                <h3>WASHINGTON</h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FACILITIES ================= -->
+<section class="facilities">
+    <h1>Our Facilities</h1>
+    <p>
+        We provide world-class facilities to ensure a comfortable
+        and effective learning environment.
+    </p>
+
+    <div class="row">
+        <div class="facilities-col">
+            <img src="library.png" alt="Library">
+            <h3>World Class Library</h3>
+            <p>
+                Our library has thousands of books, digital resources,
+                and quiet study areas for students.
+            </p>
+        </div>
+
+        <div class="facilities-col">
+            <img src="basketball.png" alt="Playground">
+            <h3>Largest Playground</h3>
+            <p>
+                Sports facilities encourage physical fitness, teamwork,
+                and a healthy lifestyle.
+            </p>
+        </div>
+
+        <div class="facilities-col">
+            <img src="cafeteria.png" alt="Cafeteria">
+            <h3>Tasty & Healthy Food</h3>
+            <p>
+                Our cafeteria serves hygienic, nutritious, and delicious
+                meals for students and staff.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="testimonials">
+    <h1>What Our Students Say</h1>
+    <p>
+        Students share their learning experiences and campus life with us.
+    </p>
+
+    <div class="row">
+        <div class="testimonials-col">
+            <img src="user1.jpg" alt="Student 1">
+            <div>
+                <p>
+                    The teachers are very supportive and the campus environment
+                    is excellent. I learned a lot here.
+                </p>
+                <h3>Christine Berkley</h3>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+        </div>
+
+        <div class="testimonials-col">
+            <img src="user2.jpg" alt="Student 2">
+            <div>
+                <p>
+                    This university helped me grow academically and personally.
+                    The facilities are modern and well maintained.
+                </p>
+                <h3>David Byer</h3>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CALL TO ACTION ================= -->
+<section class="cta">
+    <h1>
+        Enroll for Our Various Online Courses <br>
+        From Anywhere in the World
+    </h1>
+    <a href="#" class="hero-btn">Contact Us</a>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<section class="footer">
+    <h4>About Us</h4>
+    <p>
+        We are a leading educational institution focused on academic excellence,
+        innovation, and student success.
+    </p>
+
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+    </div>
+
+    <p>
+        Made with <i class="fa fa-heart-o"></i> by Easy Tutorials
+    </p>
+</section>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+    var navlinks = document.getElementById("navlinks");
+
+    function showmenu() {
+        navlinks.style.right = "0";
+    }
+
+    function hidemenu() {
+        navlinks.style.right = "-200px";
+    }
+</script>
+
+</body>
+</html>

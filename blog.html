@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>University Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<section class="sub-header">
+    <nav>
+        <a href="#"><img src="logo.png" alt="University Logo"></a>
+
+        <div class="nav-links" id="navlinks">
+            <i class="fa fa-times" onclick="hidemenu()"></i>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">COURSES</a></li>
+                <li><a href="#">BLOG</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </div>
+
+        <i class="fa fa-bars" onclick="showmenu()"></i>
+    </nav>
+
+    <h1>Our Certificates & Online Programs for 2025</h1>
+</section>
+
+
+
+<!-- ================= blog page content ================= -->
+<section class="blog-content">
+    <div class="row">
+
+        <article class="blog-left">
+            <img src="certificate.jpg" alt="Certificates and Online Programs 2025">
+
+            <h2>Our Certificates & Online Programs for 2025</h2>
+
+            <p>
+                In today’s rapidly evolving world, continuous learning is no longer optional—it’s essential. 
+                Our certificates and online programs are carefully designed to equip students with the skills, 
+                knowledge, and industry insights needed to excel in competitive environments. Each program 
+                combines theoretical understanding with practical applications to ensure a holistic learning experience.
+            </p>
+
+            <p>
+                Whether you are pursuing data science, business analytics, computer science, or creative fields 
+                like journalism and design, our courses provide step-by-step guidance, mentorship, and hands-on projects. 
+                Completing these programs not only strengthens your resume but also builds confidence, critical thinking, 
+                and problem-solving abilities that employers highly value.
+            </p>
+
+            <p>
+                Moreover, our flexible online learning environment allows you to balance education with other commitments, 
+                ensuring that learning is accessible anytime, anywhere. By enrolling in our programs, you join a community 
+                of motivated learners, gaining opportunities to collaborate, network, and grow your career.
+            </p>
+
+            <p>
+                Investing in knowledge today is investing in your future. Take the first step toward achieving your 
+                professional goals with our comprehensive certificates and online programs designed specifically 
+                for the challenges and opportunities of 2025 and beyond.
+            </p>
+
+            <div class="comment-box">
+                <h3>Leave a comment</h3>
+                <form class="comment-form" onsubmit="return false;">
+                    <input type="text" name="username" placeholder="Enter Name" required>
+                    <input type="email" name="email" placeholder="Enter Email" required>
+                    <textarea rows="5" name="comment" placeholder="Your comment" required></textarea>
+                    <button type="submit" class="hero-btn red-btn">POST COMMENT</button>
+                </form>
+            </div>
+        </article>
+
+        <aside class="blog-right">
+            <h3>Post Categories</h3>
+            <div><span>Business Analytics</span><span>21</span></div>
+            <div><span>Data Science</span><span>21</span></div>
+            <div><span>Machine Learning</span><span>15</span></div>
+            <div><span>Computer Science</span><span>34</span></div>
+            <div><span>Commerce</span><span>30</span></div>
+            <div><span>AutoCAD</span><span>42</span></div>
+            <div><span>Journalism</span><span>22</span></div>
+        </aside>
+
+    </div>
+</section>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+    var navlinks = document.getElementById("navlinks");
+
+    function showmenu() {
+        navlinks.style.right = "0";
+    }
+
+    function hidemenu() {
+        navlinks.style.right = "-200px";
+    }
+</script>
+
+</body>
+</html>

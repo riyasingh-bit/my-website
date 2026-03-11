@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>University Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<section class=" sub-header">
+    <nav>
+        <a href="#"><img src="logo.png" alt="University Logo"></a>
+
+        <div class="nav-links" id="navlinks">
+            <i class="fa fa-times" onclick="hidemenu()"></i>
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">COURSES</a></li>
+                <li><a href="#">BLOG</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </div>
+
+        <i class="fa fa-bars" onclick="showmenu()"></i>
+    </nav>
+<h1>About us</h1>
+</section>
+<!--------about us content ----------------->
+
+<section class="about-us">
+    <div class="row">
+        <div class="about-col">
+    <h1>We are the world's largest university</h1>
+    <p> we are good university</p>
+    <a href="" class="hero-btn red-btn"> Explore now</a>
+        </div>
+        
+        <div class="about-col">
+            <img src="about.jpg">
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+<section class="footer">
+    <h4>About Us</h4>
+    <p>
+        We are a leading educational institution focused on academic excellence,
+        innovation, and student success.
+    </p>
+
+    <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+    </div>
+
+    <p>
+        Made with <i class="fa fa-heart-o"></i> by Easy Tutorials
+    </p>
+</section>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+    var navlinks = document.getElementById("navlinks");
+
+    function showmenu() {
+        navlinks.style.right = "0";
+    }
+
+    function hidemenu() {
+        navlinks.style.right = "-200px";
+    }
+</script>
+
+</body>
+</html>
